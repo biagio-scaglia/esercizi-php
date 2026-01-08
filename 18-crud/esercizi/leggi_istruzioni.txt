@@ -1,0 +1,17 @@
+<?php
+/**
+ * ESERCIZIO CRUD
+ * 
+ * Visto che questo argomento è complesso e interconnesso,
+ * invece di farti scrivere da zero ogni file, ti invito a STUDIARE e RICPIARE
+ * i file presenti nella cartella soluzioni.
+ * 
+ * 1. create.php: Impara a fare INSERT.
+ * 2. read.php: Impara a fare SELECT e ciclare i risultati.
+ * 3. update.php: Impara a gestire il prepopolamento del form.
+ * 4. delete.php: Impara a gestire la cancellazione sicura (o quasi).
+ * 
+ * Copiali qui nella cartella 'esercizi' e prova a farli girare!
+ * (Ricordati di copiare anche connessione.php)
+ */
+?>
